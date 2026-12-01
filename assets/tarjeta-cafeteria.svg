@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t d">
+  <title id="t">Una merienda para dos</title>
+  <desc id="d">Ilustración cálida de una taza de café, granos y flores amarillas.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#fff3d6"/></linearGradient>
+    <linearGradient id="cup" x2="0" y2="1"><stop stop-color="#fffefb"/><stop offset="1" stop-color="#f8e9c7"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#6e4821" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="960" height="600" rx="30" fill="url(#paper)"/>
+  <rect x="16" y="16" width="928" height="568" rx="24" fill="none" stroke="#e6c879" stroke-width="2"/>
+  <rect x="27" y="27" width="906" height="546" rx="19" fill="none" stroke="#ecdcae" stroke-width="1" stroke-dasharray="3 8"/>
+  <g fill="none" stroke="#d3ae58" stroke-width="2" opacity=".8">
+    <path d="M78 89c45 14 55 46 21 70-20 14-44 8-47-8-2-14 15-20 22-8 6 9-4 17-12 13M882 498c-45-14-55-46-21-70 20-14 44-8 47 8 2 14-15 20-22 8-6-9 4-17 12-13"/>
+    <path d="M88 474c23-18 34-42 31-69M872 126c-23 18-34 42-31 69"/>
+  </g>
+  <g transform="translate(138 300)" filter="url(#shadow)">
+    <ellipse cx="0" cy="130" rx="118" ry="20" fill="#d9bd7b" opacity=".3"/>
+    <ellipse cx="0" cy="111" rx="113" ry="24" fill="#fffaf0" stroke="#c69c4d" stroke-width="4"/>
+    <path d="M-69-27h129v100c0 29-21 51-50 51h-29c-29 0-50-22-50-51z" fill="url(#cup)" stroke="#bd934a" stroke-width="4"/>
+    <path d="M60-7h19c39 0 42 62 0 68H60" fill="none" stroke="#bd934a" stroke-width="8"/>
+    <ellipse cx="-5" cy="-26" rx="64" ry="18" fill="#fff8e8" stroke="#bd934a" stroke-width="4"/>
+    <ellipse cx="-5" cy="-28" rx="52" ry="11" fill="#7c4a2a"/>
+    <path d="M-24-79c-16-20 16-26 2-50M-2-83c-15-22 17-28 2-51M20-79c-14-20 16-28 1-48" fill="none" stroke="#d6b465" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-35 1c14 7 29 7 44 0" fill="none" stroke="#fffdf6" stroke-width="3" opacity=".8"/>
+  </g>
+  <g fill="#8c512c" stroke="#6e3b21" stroke-width="2">
+    <g transform="translate(285 190) rotate(-23)"><ellipse rx="20" ry="11"/><path d="M-15 0q15-9 30 0" fill="none" stroke="#e5c18b" stroke-width="2"/></g>
+    <g transform="translate(308 407) rotate(18)"><ellipse rx="19" ry="10"/><path d="M-14 0q14-8 28 0" fill="none" stroke="#e5c18b" stroke-width="2"/></g>
+    <g transform="translate(253 449) rotate(-33)"><ellipse rx="15" ry="8"/><path d="M-11 0q11-6 22 0" fill="none" stroke="#e5c18b" stroke-width="2"/></g>
+  </g>
+  <g transform="translate(790 160)">
+    <path d="M0 63v92M0 105c-23-22-39-20-51-15 12 22 28 28 51 25M0 126c21-22 39-20 51-14-12 22-28 28-51 25" fill="none" stroke="#aeb177" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(0 39)" fill="#efc85e"><ellipse cy="-22" ry="15" rx="8"/><ellipse cy="22" ry="15" rx="8"/><ellipse cx="-22" rx="15" ry="8"/><ellipse cx="22" rx="15" ry="8"/><ellipse cx="-16" cy="-16" rx="8" ry="15" transform="rotate(-45 -16 -16)"/><ellipse cx="16" cy="-16" rx="8" ry="15" transform="rotate(45 16 -16)"/><ellipse cx="-16" cy="16" rx="8" ry="15" transform="rotate(45 -16 16)"/><ellipse cx="16" cy="16" rx="8" ry="15" transform="rotate(-45 16 16)"/><circle r="9" fill="#a9773e"/></g>
+  </g>
+  <g transform="translate(809 424)">
+    <path d="M0 48V95M0 73c-18-17-31-15-41-11 10 17 23 21 41 19M0 86c17-17 30-15 40-10-10 16-22 20-40 18" fill="none" stroke="#aeb177" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(0 26)" fill="#efc85e"><ellipse cy="-17" ry="11" rx="6"/><ellipse cy="17" ry="11" rx="6"/><ellipse cx="-17" rx="11" ry="6"/><ellipse cx="17" rx="11" ry="6"/><ellipse cx="-12" cy="-12" rx="6" ry="11" transform="rotate(-45 -12 -12)"/><ellipse cx="12" cy="-12" rx="6" ry="11" transform="rotate(45 12 -12)"/><ellipse cx="-12" cy="12" rx="6" ry="11" transform="rotate(45 -12 12)"/><ellipse cx="12" cy="12" rx="6" ry="11" transform="rotate(-45 12 12)"/><circle r="7" fill="#a9773e"/></g>
+  </g>
+  <text x="500" y="242" text-anchor="middle" fill="#b58b43" font-family="Georgia,serif" font-size="17" letter-spacing="5">UN PLAN PARA COMPARTIR</text>
+  <text x="500" y="308" text-anchor="middle" fill="#69502e" font-family="Georgia,serif" font-size="45" font-style="italic">Una merienda</text>
+  <text x="500" y="361" text-anchor="middle" fill="#69502e" font-family="Georgia,serif" font-size="45" font-style="italic">para dos</text>
+  <path d="M405 394h190" stroke="#d7b86a" stroke-width="2"/>
+  <text x="500" y="430" text-anchor="middle" fill="#a18451" font-family="Georgia,serif" font-size="18" letter-spacing="2">CAFÉ · ALGO RICO · VOS Y YO</text>
+  <g fill="#d7b86a"><path d="m500 455 5 12 13 1-10 8 4 12-12-7-11 7 4-12-10-8 13-1z"/><circle cx="463" cy="468" r="3"/><circle cx="537" cy="468" r="3"/></g>
+</svg>
