@@ -21,9 +21,13 @@ main{width:100%;padding:24px;display:grid;place-items:center}.envelope{position:
 @media(max-width:480px){main{padding:18px}.envelope{width:min(88vw,390px)}.f1{left:4%;top:17%}.f2{right:5%;bottom:13%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style>
+<style>
+body.night-mode{background:radial-gradient(ellipse at 50% -8%,#26385b 0,transparent 48%),linear-gradient(180deg,#101a31,#18253d 58%,#101a30)}body.night-mode .lights{opacity:.42}body.night-mode .flower{display:none}body.night-mode .envelope{background:linear-gradient(145deg,#273752,#17243b);border-color:#c3a654;box-shadow:0 22px 60px #05091480,inset 0 0 0 7px #1d2b43}body.night-mode .letter-paper{background:linear-gradient(160deg,#263651,#1b2941);border-color:#b49a58;box-shadow:0 4px 14px #05091480}body.night-mode .letter-paper:before,body.night-mode .letter-paper:after{color:#e0c66d}body.night-mode .front{background:linear-gradient(150deg,#263651,#1c2b45)}body.night-mode .front:before{background:linear-gradient(140deg,#d4bd7d,#9c8040)}body.night-mode .flap{background:linear-gradient(145deg,#30415d,#22324c)}body.night-mode .flap:after{background:linear-gradient(150deg,#d4bd7d,#9c8040)}body.night-mode .address{color:#f3e5bd}body.night-mode .address em{color:#e7c66c}body.night-mode .night-sky{display:block}
+.night-sky{display:none;position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;color:#e7d28c}.night-sky .moon{position:absolute;right:8%;top:15%;font-size:38px;opacity:.75;text-shadow:0 0 22px #dfce91}.night-sky .star{position:absolute;opacity:.64;text-shadow:0 0 12px #d9ca8a}.night-sky .s1{left:8%;top:24%;font-size:13px}.night-sky .s2{right:20%;top:36%;font-size:15px}.night-sky .s3{left:14%;bottom:25%;font-size:11px}.night-sky .s4{right:9%;bottom:22%;font-size:14px}
+</style>
 </head>
 <body>
-<div class="lights" aria-hidden="true"></div><span class="flower f1" aria-hidden="true">✿</span><span class="flower f2" aria-hidden="true">❀</span>
+<div class="lights" aria-hidden="true"></div><div class="night-sky" aria-hidden="true"><span class="moon">☾</span><span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span><span class="star s4">✧</span></div><span class="flower f1" aria-hidden="true">✿</span><span class="flower f2" aria-hidden="true">❀</span>
 <main><button class="envelope" id="envelope" type="button" aria-label="Abrir sobre">
   <span class="letter-paper" aria-hidden="true"></span>
   <span class="front" aria-hidden="true"></span>
@@ -31,6 +35,9 @@ main{width:100%;padding:24px;display:grid;place-items:center}.envelope{position:
   <span class="flap" aria-hidden="true"></span>
 </button></main>
 <script>
+
+const FORCE_NIGHT_MODE = true; // Set true to keep night mode on at any hour.
+function updateArgentinaNightMode(){const hour=Number(new Intl.DateTimeFormat('en',{timeZone:'America/Argentina/Buenos_Aires',hour:'2-digit',hourCycle:'h23'}).format(new Date()));document.body.classList.toggle('night-mode',FORCE_NIGHT_MODE||hour>=20||hour<5)}updateArgentinaNightMode();setInterval(updateArgentinaNightMode,15000);
 const envelope=document.querySelector('#envelope');
 envelope.addEventListener('click',()=>{if(envelope.classList.contains('open'))return;envelope.classList.add('open');envelope.setAttribute('aria-label','Abriendo el calendario de Adviento');setTimeout(()=>{window.location.href='adviento-para-mi-amor.html'},850)});
 </script>
