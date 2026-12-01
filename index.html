@@ -36,7 +36,7 @@ body.night-mode{background:radial-gradient(ellipse at 50% -8%,#26385b 0,transpar
 </button></main>
 <script>
 
-const FORCE_NIGHT_MODE = true; // Set true to keep night mode on at any hour.
+const FORCE_NIGHT_MODE = false; // Set true to keep night mode on at any hour.
 function updateArgentinaNightMode(){const hour=Number(new Intl.DateTimeFormat('en',{timeZone:'America/Argentina/Buenos_Aires',hour:'2-digit',hourCycle:'h23'}).format(new Date()));document.body.classList.toggle('night-mode',FORCE_NIGHT_MODE||hour>=20||hour<5)}updateArgentinaNightMode();setInterval(updateArgentinaNightMode,15000);
 const envelope=document.querySelector('#envelope');
 envelope.addEventListener('click',()=>{if(envelope.classList.contains('open'))return;envelope.classList.add('open');envelope.setAttribute('aria-label','Abriendo el calendario de Adviento');setTimeout(()=>{window.location.href='adviento-para-mi-amor.html'},850)});
